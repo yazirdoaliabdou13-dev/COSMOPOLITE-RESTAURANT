@@ -1,0 +1,26 @@
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://picsum.photos/1920/800?random=10') center/cover no-repeat;
+    height: 80vh;
+    color: white;
+}
+
+.hero .container {
+    height: 100%;
+}
+
+.about-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    font-weight: bold;
+    color: #b22222; 
+    font-size: 1.2rem;
+}
+
+footer a {
+    text-decoration: none;
+}
